@@ -1,0 +1,60 @@
+{"created_at":"2026-01-01T00:00:00Z","job_id":"J0001","preferred_skills":["REST API","Docker","Git"],"required_skills":["Python","SQL","FastAPI"],"title":"Python Developer"}
+{"created_at":"2026-06-22T17:01:33Z","job_id":"J0002","preferred_skills":["REST API","CSS","JavaScript"],"required_skills":["React","Git","HTML"],"title":"Frontend Developer"}
+{"created_at":"2026-02-27T22:26:18Z","job_id":"J0003","preferred_skills":["Docker","JavaScript"],"required_skills":["MongoDB","Git","SQL","Node.js"],"title":"Backend Developer"}
+{"created_at":"2026-03-21T10:58:19Z","job_id":"J0004","preferred_skills":["Machine Learning","Python","TensorFlow"],"required_skills":["NumPy","PyTorch","Scikit-learn"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-04-05T16:17:29Z","job_id":"J0005","preferred_skills":["PostgreSQL","SQL","NumPy","Excel"],"required_skills":["Pandas","Python"],"title":"Data Analyst"}
+{"created_at":"2026-03-29T18:43:14Z","job_id":"J0006","preferred_skills":["Git","Python","Linux","AWS"],"required_skills":["Kubernetes","Docker"],"title":"DevOps Engineer"}
+{"created_at":"2026-06-02T11:20:52Z","job_id":"J0007","preferred_skills":["HTML","Node.js","JavaScript"],"required_skills":["MongoDB","React","CSS"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-25T07:24:12Z","job_id":"J0008","preferred_skills":["AWS","SQL","Python"],"required_skills":["Pandas","Docker","PostgreSQL"],"title":"Data Engineer"}
+{"created_at":"2026-03-14T10:46:42Z","job_id":"J0009","preferred_skills":["Linux","SQL"],"required_skills":["Python","Git","REST API","Java"],"title":"Software Engineer"}
+{"created_at":"2026-05-23T10:50:20Z","job_id":"J0010","preferred_skills":["PyTorch","Python"],"required_skills":["FastAPI","Docker","NumPy","Machine Learning"],"title":"AI Engineer"}
+{"created_at":"2026-03-16T11:28:29Z","job_id":"J0011","preferred_skills":["REST API","Git","Docker","SQL"],"required_skills":["FastAPI","Python"],"title":"Python Developer"}
+{"created_at":"2026-02-27T21:43:23Z","job_id":"J0012","preferred_skills":["JavaScript","HTML","REST API","Git"],"required_skills":["React","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-04-06T04:23:53Z","job_id":"J0013","preferred_skills":["Git","MongoDB","SQL"],"required_skills":["Docker","Node.js","JavaScript"],"title":"Backend Developer"}
+{"created_at":"2026-02-13T13:24:47Z","job_id":"J0014","preferred_skills":["TensorFlow","Scikit-learn","Machine Learning","PyTorch"],"required_skills":["NumPy","Python"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-04-08T23:45:46Z","job_id":"J0015","preferred_skills":["SQL","PostgreSQL"],"required_skills":["NumPy","Python","Pandas","Excel"],"title":"Data Analyst"}
+{"created_at":"2026-06-20T04:59:30Z","job_id":"J0016","preferred_skills":["AWS","Docker","Linux"],"required_skills":["Python","Kubernetes","Git"],"title":"DevOps Engineer"}
+{"created_at":"2026-01-21T23:50:42Z","job_id":"J0017","preferred_skills":["JavaScript","CSS"],"required_skills":["Node.js","MongoDB","HTML","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-28T06:39:16Z","job_id":"J0018","preferred_skills":["Docker","Python","Pandas"],"required_skills":["SQL","AWS","PostgreSQL"],"title":"Data Engineer"}
+{"created_at":"2026-05-15T23:49:46Z","job_id":"J0019","preferred_skills":["Python","Git","Java","SQL"],"required_skills":["Linux","REST API"],"title":"Software Engineer"}
+{"created_at":"2026-04-12T00:49:00Z","job_id":"J0020","preferred_skills":["Python","NumPy"],"required_skills":["FastAPI","Docker","Machine Learning","PyTorch"],"title":"AI Engineer"}
+{"created_at":"2026-05-20T13:41:36Z","job_id":"J0021","preferred_skills":["REST API","Git"],"required_skills":["Docker","Python","FastAPI","SQL"],"title":"Python Developer"}
+{"created_at":"2026-02-08T13:45:37Z","job_id":"J0022","preferred_skills":["HTML","JavaScript","Git"],"required_skills":["React","CSS","REST API"],"title":"Frontend Developer"}
+{"created_at":"2026-05-17T14:15:10Z","job_id":"J0023","preferred_skills":["SQL","JavaScript","Docker"],"required_skills":["Git","Node.js","MongoDB"],"title":"Backend Developer"}
+{"created_at":"2026-05-14T15:15:45Z","job_id":"J0024","preferred_skills":["Python","Machine Learning","PyTorch","TensorFlow"],"required_skills":["Scikit-learn","NumPy"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-01-18T06:46:59Z","job_id":"J0025","preferred_skills":["Pandas","NumPy"],"required_skills":["PostgreSQL","Excel","Python","SQL"],"title":"Data Analyst"}
+{"created_at":"2026-01-15T13:45:00Z","job_id":"J0026","preferred_skills":["Kubernetes","Docker"],"required_skills":["Linux","AWS","Python","Git"],"title":"DevOps Engineer"}
+{"created_at":"2026-02-27T11:33:48Z","job_id":"J0027","preferred_skills":["JavaScript","React","CSS"],"required_skills":["Node.js","HTML","MongoDB"],"title":"Full Stack Developer"}
+{"created_at":"2026-06-15T11:46:00Z","job_id":"J0028","preferred_skills":["Docker","Python","AWS","PostgreSQL"],"required_skills":["SQL","Pandas"],"title":"Data Engineer"}
+{"created_at":"2026-06-15T07:05:36Z","job_id":"J0029","preferred_skills":["Python","REST API","Linux","Git"],"required_skills":["SQL","Java"],"title":"Software Engineer"}
+{"created_at":"2026-03-11T10:11:54Z","job_id":"J0030","preferred_skills":["Machine Learning","NumPy","Python"],"required_skills":["FastAPI","Docker","PyTorch"],"title":"AI Engineer"}
+{"created_at":"2026-06-08T06:00:31Z","job_id":"J0031","preferred_skills":["Git","REST API","FastAPI"],"required_skills":["SQL","Python","Docker"],"title":"Python Developer"}
+{"created_at":"2026-02-22T18:50:02Z","job_id":"J0032","preferred_skills":["JavaScript","React","HTML"],"required_skills":["CSS","REST API","Git"],"title":"Frontend Developer"}
+{"created_at":"2026-01-26T17:32:55Z","job_id":"J0033","preferred_skills":["SQL","Docker","Git","MongoDB"],"required_skills":["JavaScript","Node.js"],"title":"Backend Developer"}
+{"created_at":"2026-04-04T17:25:40Z","job_id":"J0034","preferred_skills":["Python","NumPy"],"required_skills":["PyTorch","TensorFlow","Scikit-learn","Machine Learning"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-04-29T17:08:12Z","job_id":"J0035","preferred_skills":["SQL","NumPy","Excel"],"required_skills":["Python","PostgreSQL","Pandas"],"title":"Data Analyst"}
+{"created_at":"2026-03-27T13:45:15Z","job_id":"J0036","preferred_skills":["Git","Linux","Docker"],"required_skills":["AWS","Python","Kubernetes"],"title":"DevOps Engineer"}
+{"created_at":"2026-05-17T19:31:32Z","job_id":"J0037","preferred_skills":["MongoDB","JavaScript","CSS","React"],"required_skills":["HTML","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-04-12T13:50:14Z","job_id":"J0038","preferred_skills":["Docker","Pandas"],"required_skills":["Python","AWS","PostgreSQL","SQL"],"title":"Data Engineer"}
+{"created_at":"2026-03-09T03:18:33Z","job_id":"J0039","preferred_skills":["Java","REST API","Linux"],"required_skills":["Git","SQL","Python"],"title":"Software Engineer"}
+{"created_at":"2026-05-05T22:27:19Z","job_id":"J0040","preferred_skills":["PyTorch","Machine Learning","FastAPI","NumPy"],"required_skills":["Docker","Python"],"title":"AI Engineer"}
+{"created_at":"2026-05-26T21:55:03Z","job_id":"J0041","preferred_skills":["Docker","FastAPI","REST API","SQL"],"required_skills":["Git","Python"],"title":"Python Developer"}
+{"created_at":"2026-04-09T10:27:42Z","job_id":"J0042","preferred_skills":["REST API","React","HTML","CSS"],"required_skills":["JavaScript","Git"],"title":"Frontend Developer"}
+{"created_at":"2026-03-31T03:32:09Z","job_id":"J0043","preferred_skills":["Git","MongoDB","Docker","JavaScript"],"required_skills":["SQL","Node.js"],"title":"Backend Developer"}
+{"created_at":"2026-03-03T08:57:12Z","job_id":"J0044","preferred_skills":["NumPy","Scikit-learn","TensorFlow"],"required_skills":["PyTorch","Machine Learning","Python"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-01-07T22:59:20Z","job_id":"J0045","preferred_skills":["PostgreSQL","NumPy","Python"],"required_skills":["Pandas","SQL","Excel"],"title":"Data Analyst"}
+{"created_at":"2026-04-20T04:39:35Z","job_id":"J0046","preferred_skills":["Python","Kubernetes"],"required_skills":["AWS","Linux","Git","Docker"],"title":"DevOps Engineer"}
+{"created_at":"2026-06-13T22:48:16Z","job_id":"J0047","preferred_skills":["CSS","JavaScript","MongoDB","Node.js"],"required_skills":["HTML","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-29T20:57:14Z","job_id":"J0048","preferred_skills":["PostgreSQL","AWS"],"required_skills":["Python","SQL","Docker","Pandas"],"title":"Data Engineer"}
+{"created_at":"2026-06-11T03:32:21Z","job_id":"J0049","preferred_skills":["Python","Linux","Java"],"required_skills":["Git","SQL","REST API"],"title":"Software Engineer"}
+{"created_at":"2026-02-01T21:01:10Z","job_id":"J0050","preferred_skills":["FastAPI","Docker","PyTorch","NumPy"],"required_skills":["Machine Learning","Python"],"title":"AI Engineer"}
+{"created_at":"2026-02-08T01:03:36Z","job_id":"J0051","preferred_skills":["SQL","FastAPI"],"required_skills":["Git","REST API","Python","Docker"],"title":"Python Developer"}
+{"created_at":"2026-05-20T04:28:25Z","job_id":"J0052","preferred_skills":["Git","CSS","JavaScript","React"],"required_skills":["HTML","REST API"],"title":"Frontend Developer"}
+{"created_at":"2026-03-30T19:34:55Z","job_id":"J0053","preferred_skills":["MongoDB","Node.js","SQL"],"required_skills":["JavaScript","Git","Docker"],"title":"Backend Developer"}
+{"created_at":"2026-05-23T23:00:20Z","job_id":"J0054","preferred_skills":["Scikit-learn","NumPy"],"required_skills":["PyTorch","Python","TensorFlow","Machine Learning"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-06-01T16:06:12Z","job_id":"J0055","preferred_skills":["Excel","Python"],"required_skills":["PostgreSQL","SQL","Pandas","NumPy"],"title":"Data Analyst"}
+{"created_at":"2026-03-17T05:26:27Z","job_id":"J0056","preferred_skills":["AWS","Python","Kubernetes","Linux"],"required_skills":["Git","Docker"],"title":"DevOps Engineer"}
+{"created_at":"2026-04-29T06:06:58Z","job_id":"J0057","preferred_skills":["JavaScript","HTML","CSS"],"required_skills":["React","Node.js","MongoDB"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-29T22:24:50Z","job_id":"J0058","preferred_skills":["PostgreSQL","SQL","Pandas"],"required_skills":["Python","AWS","Docker"],"title":"Data Engineer"}
+{"created_at":"2026-04-17T08:57:39Z","job_id":"J0059","preferred_skills":["Linux","Python"],"required_skills":["Java","REST API","Git","SQL"],"title":"Software Engineer"}
+{"created_at":"2026-05-19T17:16:23Z","job_id":"J0060","preferred_skills":["Docker","PyTorch"],"required_skills":["FastAPI","NumPy","Python","Machine Learning"],"title":"AI Engineer"}

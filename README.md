@@ -226,3 +226,33 @@ and should not be used directly for employment decisions.
 Meer Ali
 
 GitHub: https://github.com/MeerAli280
+
+
+## Engineering Design & Architecture
+
+### RFC-001 — Smart Resume-to-Job Matching Pipeline
+
+**Status:** Proposed | **Milestone:** Week 1, Task 2
+
+The Engineering RFC defines the planned architecture for a scalable,
+explainable, and fairness-aware resume-to-job matching system.
+
+- Two-stage retrieval and explainable re-ranking.
+- Target capacity of 50,000 candidates and 5,000 active jobs.
+- Canonical skill taxonomy with 15 alias mappings.
+- Mandatory and preferred skill weighting with a missing-skill score cap.
+- Explainable FastAPI JSON response contract.
+- Chronological data splitting and leakage prevention.
+- Fairness-aware feature exclusion and deterministic fallback.
+- End-to-end p95 latency target below 150 ms.
+
+### Design Documents
+
+| Document | Format |
+|---|---|
+| [RFC-001 — Engineering Design](docs/rfc/RFC-001-matching-pipeline.md) | Markdown |
+| [RFC-001 — Engineering Design PDF](docs/rfc/RFC-001-matching-pipeline.pdf) | PDF |
+
+> Architecture, scoring weights, and latency budgets are proposed design
+> targets. Production performance and model calibration will be validated
+> during subsequent implementation milestones.
